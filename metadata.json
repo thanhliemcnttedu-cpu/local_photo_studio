@@ -1,0 +1,6 @@
+{
+  "name": "Local Photo Studio Pro",
+  "description": "Phần mềm chỉnh màu ảnh chuyên nghiệp offline với HSL, Color Grading, Tone Curve, Preset, Sync, Batch Editing và Export hàng loạt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

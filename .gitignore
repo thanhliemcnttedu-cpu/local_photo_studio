@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+.desktop-stage/
+.aistudio/
+Preset mau tich hop/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
